@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100%;
+    height: 50%px;
+    padding: 40px;
+    border: 2px solid black;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    
+    /* Total bredd: 200px (inklusive padding och border) */
+    /* Total höjd: 100px (inklusive padding och border) */
+}
+
+html {
+    font-size: 16px; /* Basstorlek för rem-enheter */
+}
+
+body {
+    font-size: 1rem; /* 16px */
+    font-family: Verdana, sans-serif;
+    line-height: 1.5; /* 24px */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4rem; /* 32px */
+}
+
+footer {
+    width: 80%; /* Relativt till förälderelement */
+    max-width: 600px;
+    line-height: 4; /* 24px */
+    margin: 2rem auto; /* 32px */
+    background-color: lightgray;
+  
+    border-radius: 10px; 
+    text-align: center;
+
+}
+
+h1 {
+    font-size: 2rem; /* 24px -> 28.8px */
+    font-weight: bold;
+    
+}
+
+h2 {
+    font-size: 1.5rem; /* 24px -> 28.8px */
+    font-weight: bold;
+    
+}
+

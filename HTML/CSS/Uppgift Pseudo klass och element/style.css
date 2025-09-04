@@ -1,0 +1,28 @@
+html,body{height:100%}
+
+main 
+ {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #c9c2c2;
+    min-height: 200px;
+}
+
+
+.btn {
+    color:orangered;
+    font-family: Tahoma ,sans-serif;
+    background-color: rgb(117, 122, 124);
+    padding: 0.75rem 1.5rem; /* 12px 24px */
+    border-radius: 50px;
+    font-size: 2rem; /* 16px */
+    cursor: pointer;
+
+}
+
+

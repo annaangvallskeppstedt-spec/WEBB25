@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Fågelskådning i Stockholm för nybörjare</h1>
+    <h2>Vill du veta mer om fågelskådning i Stockholm? Då har du hittat rätt!</h2>
+    <p>På detta sajt finns den en samling av information och länkar som kan 
+        hjälpa dig att komma igång med fågelskådning i Stockholm. För visst finns det fåglar i staden också!</p>
+
+    <p>De vanligaste fågelarter i Stockholm inkluderar följande:</p>
+    <ol>
+        <li>koltrast (Turdus merula)</li>
+        <img src="https://wildambience.com/wp-content/uploads/2022/08/common_blackbird_800px.jpg" alt="koltrast">
+        <p>Foto: Marie Gillander</p>
+        <li>talgoxe (Parus major)</li>
+        <img src="https://wildambience.com/wp-content/uploads/2021/07/Wild-Ambience_Great_Tit.jpg" alt="talgoxe">
+        <p>Foto: Piotr Krzeslak / shutterstock.com</p>
+        <li>björktrast (Turdus pilaris)</li>
+        <li>gråsparv</li>
+        <li>ringduva</li>
+        <li>blåmes</li>
+        <li>fiskmås</li>
+        <li>pilfink</li>
+        <li>skata</li>
+        <li>grönfink</li>
+        <li>steglits</li>
+    </ol>
+
+
+    <p>Några bra länkar som kan hjälpa dig att komma igång:</p>
+    <ul>
+        <li><a href="https://stof.nu/">Sveriges Ornitologiska Förening</a> har varit aktiv i Stockholm i 60 år och är
+            duktiga på att informera om fågelarterna som finns i området. På deras hemsida läggs det upp information
+            kring fågelskådning i
+            Stockholm båda i form av utflykter och informationskvällar.</li>
+        <li><a
+                href="https://www.studieframjandet.se/amnen/djur-och-natur/faglar/?region=Stockholms+l%C3%A4n">Studiefrämjandet</a>
+            erbjuder kurser och aktiviteter kring fågelskådning i Stockholm och andra delar av landet.</li>
+        <li>På <a href="https://www.natursidan.se/guide/natursidans-guide-till-fagelskadning/">Natursidan</a> finns det
+            en bra guide till hur du sätter igång med fågelskådning.</li>
+        <li>Det gjordes en inventering av fågelarter i Stockholm under 2023 - resultaten finner du hos <a
+                href="https://miljobarometern.stockholm.se/content/docs/tema/natur/Faglar/Fagelinvent_2023_tillg_anp.pdf">Miljöbarometern
+                Stockholm.</a></li>
+        <li><a href="https://birdlife.se/">BirdLife Sverige</a> är den svenska partnern del av det globala partnerskapet
+            BirdLife International och spelar en viktig roll som kommunikatör av kunskap i fågelskyddsfrågor.</li>
+    </ul>
+
+<p>Vi vill gärna veta mer om dig för att kunna kartlägga fågelskådningsintresse i Stockholm. Fyll gärna i följande formulär:</p>
+
+
+<form action="/contact" method="post">
+    <div>
+        <label for="name">Namn:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div>
+        <label for="email">E-post:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div>
+        <label for="age">Ålder:</label>
+        <input type="number" id="age" name="age" min="0" max="120">
+    </div>
+
+    <div>
+        <label for="gender">Kön:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Man</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Kvinna</label>
+        <input type="radio" id="icke-binär" name="gender" value="icke-binär">
+        <label for="icke-binär">Icke-binär</label>
+    </div>
+
+    <div>
+        <label for="interests">Nivå</label>
+        <input type="checkbox" id="sport" name="interests" value="sport">
+        <label for="sport">Nybörjare</label>
+        <input type="checkbox" id="music" name="interests" value="music">
+        <label for="music">Erfaren</label>
+    </div>
+
+    <div>
+        <label for="country">Var bor du?</label>
+        <select id="country" name="country">
+            <option value="">Välj</option>
+            <option value="se">Stockholms innerstad</option>
+            <option value="no">Stockholms förort</option>
+            <option value="dk">Annan stad i Sverige</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="message">Meddelande:</label>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea>
+    </div>
+
+    <input type="submit" value="Skicka">
+</form>
+
+
+</body>
+
+</html>
